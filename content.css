@@ -1,0 +1,109 @@
+/* content.css */
+
+#mt-overlay {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  width: 320px;
+  max-height: 420px;
+  background: #1e1e2e;
+  border: 1px solid #313244;
+  border-radius: 12px;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.5);
+  display: flex;
+  flex-direction: column;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 13px;
+  color: #cdd6f4;
+  z-index: 99999;
+  overflow: hidden;
+}
+
+.mt-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  background: #181825;
+  border-bottom: 1px solid #313244;
+  flex-shrink: 0;
+}
+
+.mt-icon { font-size: 16px; }
+
+.mt-title {
+  font-weight: 600;
+  flex: 1;
+  color: #cdd6f4;
+}
+
+.mt-badge {
+  font-size: 11px;
+  padding: 2px 8px;
+  border-radius: 99px;
+  background: #313244;
+  color: #a6adc8;
+}
+.mt-badge.loading    { background: #fab387; color: #1e1e2e; }
+.mt-badge.recording  { background: #f38ba8; color: #1e1e2e; animation: pulse 1.5s infinite; }
+.mt-badge.processing { background: #89b4fa; color: #1e1e2e; }
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.6; }
+}
+
+.mt-body {
+  flex: 1;
+  overflow-y: auto;
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-height: 80px;
+  max-height: 240px;
+}
+
+.mt-hint {
+  color: #585b70;
+  font-size: 12px;
+  line-height: 1.5;
+  margin: auto;
+  text-align: center;
+}
+
+.mt-line {
+  color: #cdd6f4;
+  line-height: 1.5;
+  padding: 4px 0;
+  border-bottom: 1px solid #313244;
+  margin: 0;
+}
+
+.mt-line:last-child { border-bottom: none; }
+
+.mt-footer {
+  display: flex;
+  gap: 8px;
+  padding: 10px 14px;
+  background: #181825;
+  border-top: 1px solid #313244;
+  flex-shrink: 0;
+}
+
+.mt-btn {
+  flex: 1;
+  padding: 7px 0;
+  border: none;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.15s;
+}
+.mt-btn:hover { opacity: 0.85; }
+
+.mt-start { background: #a6e3a1; color: #1e1e2e; }
+.mt-stop  { background: #f38ba8; color: #1e1e2e; }
+.mt-dl    { background: #89b4fa; color: #1e1e2e; }
+.mt-hidden { display: none !important; }
